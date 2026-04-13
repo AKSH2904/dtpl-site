@@ -52,3 +52,22 @@ npm run lint
 
 - Generated folders such as `.next/` and dependencies such as `node_modules/` are intentionally ignored.
 - Local environment files are ignored by default.
+
+## GitHub Pages
+
+This repository is configured for GitHub Pages deployment through GitHub Actions.
+
+- Production URL: `https://aksh2904.github.io/dtpl-site/`
+- Pages builds use `output: "export"` with the repository subpath configured automatically in CI.
+
+To test the GitHub Pages build locally:
+
+```bash
+GITHUB_PAGES=true npm run build
+```
+
+On Windows Command Prompt:
+
+```bat
+set GITHUB_PAGES=true && npm run build
+```
